@@ -60932,7 +60932,7 @@
   <HCS i="7844">
    <EN>Raw Movement</EN>
    <DC />
-   <KR>原始變化</KR>
+   <KR>球威</KR>
    <ES>Movimiento crudo</ES>
    <JP>生の動き</JP>
    <CN>原始运动</CN>
@@ -66677,7 +66677,7 @@
   <HCS i="8566">
    <EN>The potential contract value may not be more than twice as high as the total contract value if it surpasses the typical above average player salary</EN>
    <DC />
-   <KR>若超過一般以上平均球員薪資，潛在合約價值可能不得超過總合約價值的兩倍</KR>
+   <KR>潛在的合約價值如果超過一般優秀球員的薪水，其金額不得超過總合約價值的兩倍。</KR>
    <ES>El valor potencial del contrato no puede ser más del doble del valor total del contrato si supera el salario típico de un jugador por encima del promedio.</ES>
    <JP>潜在的な契約額は、通常の平均以上のプレーヤーの給与を超える場合、総契約額の2倍を超えてはなりません。</JP>
    <CN>如果超过典型的高于平均水平的球员工资，潜在合約价值可能不超过合約总价值的两倍</CN>
@@ -141402,7 +141402,7 @@
   <HCS i="18088">
    <EN>As a commish, you may offer above budget limits</EN>
    <DC />
-   <KR>作為球隊經理，您可以提供高於預算限制的報价</KR>
+   <KR>作為聯盟管理者，你可以提供超出預算限制的報價。</KR>
    <ES>Como compromiso, puede ofrecer por encima de los límites presupuestarios</ES>
    <JP>コミッシュとして、あなたは予算の制限を超えて提供することができます</JP>
    <CN>作为承诺，您可以提供超出预算限制的报价</CN>

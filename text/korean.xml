@@ -111573,11 +111573,11 @@ B. [%leaguename]的季後賽今日開打，首場戰事是[%string#1]。對於�
 <COND id="177" value="1" />
 <COND id="174" value="10" />
 </OBJ>
-<OBJ id="40326" text="[笛音#1] 在 [%ownergoal position] 似乎比我們以前得到的那個球員要好，但我不這麼認為。我知道有其他球員可以幫忙的。我只是要求你們之中叫一個過來。">
+<OBJ id="40326" text="[%personlink#1] 可能看起來是[%ownergoal position]位置上的升級，但我不認為如此。我知道有些人本來可以幫忙。 我所要求的只是你帶來其中一位。">
 <COND id="174" value="10" />
 <COND id="177" value="0" />
 </OBJ>
-<OBJ id="40806" text="做得好，升級了我們隊的[%ownergoal]。我很討厭看到陣容中的次級球員，所以很高興你找到一個提升的選手。">
+<OBJ id="40806" text="在升級我們隊伍的[%ownergoal position]上做得很好。我討厭看到水平不夠的球員在先發名單中，所以我很高興你找到了一位升級球員。">
 <COND id="173" value="90" />
 </OBJ>
 <OBJ id="40807" text="在[%ownergoal position]方面，我們已經有所進步。也許不像我所希望的那樣大幅進步，但任何進步都是好的。">
